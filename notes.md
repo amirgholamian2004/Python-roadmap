@@ -54,18 +54,15 @@ then it gets shut down through (turn_off) method.
 
 [Files: car.py, heater.py, sensor.py]
 
-# northwind_dataset:
+# Northwind_dataset:
 ## Hands-on practice with Excel and SQL on a public sample sales dataset:
 What's inside
 1. The Northwind dataset files used for the exercises
 2. A query file with queries covering topics such as:
-Filtering and sorting data (WHERE, ORDER BY)
-Aggregations (GROUP BY, HAVING, COUNT, SUM, AVG)
-Joins across multiple tables (INNER JOIN, LEFT JOIN).
+Filtering and sorting data (WHERE, ORDER BY), Aggregations (GROUP BY, HAVING, COUNT, SUM, AVG), Joins across multiple tables (INNER JOIN, LEFT JOIN).
 3. A SQL database file which will be generated when you first run the 'load-database' file.
-
-Notes
+***
 The Northwind dataset is a well-known sample database.
 All queries were written by me as practice exercises.
-
+***
 [Files: excel_practice_northwind_RAW.xlsx, load-database.py, query.py]
